@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "slug": "macon-bibb-school-blight-tax-2027-proposal",
+      "section": "Local",
+      "eyebrow": "LOCAL | TAXATION & PUBLIC RECORDS",
+      "title": "Macon-Bibb would drop the school blight tax in 2027. What happens to the 2026 bills?",
+      "dek": "Mayor Lester Miller’s proposal would end the school blight charge in 2027. It leaves open what happens to the 2026 bills.",
+      "date": "December 11, 2026",
+      "author": "The Ocmulgee Free Press",
+      "readTime": "5 min read",
+      "featured": false,
+      "accent": "red",
+      "featuredImage": "",
+      "featuredImageAlt": "",
+      "featuredImageCaption": "",
+      "body": [
+        "Macon-Bibb County would stop directly multiplying the school maintenance and operations tax rate on properties designated as blighted under a proposal Mayor Lester Miller is bringing to commissioners Tuesday. If adopted, the change would apply beginning with tax year 2027, including to properties already designated as blighted. For owners billed under the current ordinance, that leaves an immediate question. What happens to the education blight charges the county has already assessed?",
+        "The measure is item 11(a) on the December 15 pre-commission agenda. For nearly two months, a Bibb County resident has sought an explanation of how the county could multiply a school tax when the Georgia Constitution expressly limits the blight-tax adjustment to county or municipal millage. The mayor’s proposal gives the county attorney’s conclusion that the ordinance was lawful. It offers no explanation reconciling the school charge with that constitutional limit. And it includes no review of earlier bills, accounting of money collected, or process for correcting a charge if the county finds it was improper.",
+        "## How the county calculated the education charge",
+        "Commissioners adopted Ordinance O-25-0046 on October 14, 2025. It raised the multiplier from seven to 15, added the Board of Education to the program and directed a 5% administrative fee on school blight collections to the county general fund, with the balance payable to the school authority. The county’s billing vendor described how the system implemented the change. It kept the regular school tax in place and added a separate “Blight Tax Education” charge equal to 15 times that tax. Under the vendor’s formula, the two school charges together amounted to 16 times the ordinary school maintenance and operations tax. That is a description of how the system billed the charge, separate from the question of what the county could lawfully collect. Countywide records would show how many owners were billed that way. It takes collection and distribution records to establish how much owners paid, how much the county kept and how much reached the school district.",
+        "## The constitutional question the county still owes residents an answer to",
+        "Article IX, Section II, Paragraph VII(d) of the Georgia Constitution authorizes local blight-tax programs. It says a change in rate under that provision “shall affect only the general millage rate for county or municipal maintenance and operations.” School millage is a separate levy. In a letter dated October 16, a resident asked the county attorney to identify the authority for applying the multiplier to that levy, retaining 5% of the proceeds and involving the Board of Education.",
+        "Miller’s proposal says the county attorney considers the 2025 ordinance lawfully adopted and implemented. The proposal cites Chatham County v. Smith as a reason to reduce legal risk. On October 14, 2026, the Georgia Supreme Court affirmed that Chatham County’s fire protection charge was an unlawful property tax because it was imposed without regard to property value. The court did not decide whether Macon-Bibb could multiply school millage or whether its taxpayers are due refunds. The proposal never identifies the provision that allowed Macon-Bibb to multiply school millage in the first place. Its own account is also internally inconsistent. One paragraph describes the current tax as seven times the original levy. The county’s ordinance and billing records show it used 15 for 2026.",
+        "## What the county quoted for access to email indexes",
+        "The county released a written explanation of its billing formula. Obtaining the correspondence behind the policy has proved harder. On November 10, Michael McNeill of the county’s open-records team confirmed that IT had already searched the email archives and generated spreadsheets listing senders, recipients, dates and subject lines. For a legal review of the full set of search reports, he quoted $12,171.05 up front, plus IT costs, and estimated that production would take about 16 months.",
+        "The original search was broad. The term “5%” alone hit the export tool’s 50,000-result limit. McNeill acknowledged that duplicates might account for thousands of entries and invited the requester to narrow the search. His own figures showed why narrowing made sense. The ordinance number returned just 34 matches. The resident’s email address returned 24.",
+        "McNeill offered to narrow the searches and said the county would refund any difference if the actual review cost less than the estimate. The $12,171.05 figure applied to review of the full set of indexes. His November 10 letter gave no separate price for producing just the 34 entries that mentioned the ordinance number.",
+        "## What commissioners will consider Tuesday",
+        "Under Miller’s proposal, the county would apply a multiplier of 30 to its own general maintenance and operations rate and stop multiplying school millage. Doubling the county multiplier would still produce a lower blight rate than the two 2026 blight charges combined. Using the 2026 net county rate of 9.575 mills, the proposed factor of 30 yields 287.25 mills. Applying the current factor of 15 to both the county rate and the 14.674-mill school rate yields 363.735 mills. That comparison holds the rates constant and covers only the blight component.",
+        "Once the county formally removes a property’s blight designation, the draft would make the owner eligible for a 75% reduction in the county maintenance and operations rate, up from 50%, beginning with the next bill. The reduction could run for up to four successive years, depending on documented remediation costs. The draft would replace the 5% school-collection provision and keep the requirement that increased revenue be segregated for redevelopment. It would also expressly allow the county to fund other governmental entities for redevelopment and support of public spaces and facilities in Macon-Bibb. The language names no recipient, project or dollar amount. Commissioners can ask who would approve those transfers and how residents could verify what the money bought.",
+        "Ahead of a new tax year, property owners are still missing the countywide figures that matter most. How many bills carried the education charge? How much was billed, collected, retained and distributed? Will the county review 2026 assessments and identify any payments that warrant correction? Adopting a new formula would settle none of those questions.",
+        "Meeting information. Tuesday, December 15, 2026, at 4 p.m., Macon-Bibb County pre-commission meeting, City Hall, 700 Poplar Street, Macon. Item 11(a), “Changes to the Code.” The proposed ordinance begins on page 496 of the 515-page packet.",
+        "Public sources. [Macon-Bibb County meeting agendas](https://maconbibbcoga.portal.civicclerk.com/) · [Georgia Constitution, Article IX, Section II, Paragraph VII(d)](https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf#page=83) · [Georgia Supreme Court opinion in Chatham County v. Smith](https://law.justia.com/cases/georgia/supreme-court/2026/s26a0699.html)"
+      ],
+      "images": []
+    },
+    {
       "slug": "anti-flock-resources-deflock-flockhopper-have-i-been-flocked",
       "section": "FLOCK Watch",
       "eyebrow": "FLOCK WATCH | PRIVACY RESOURCES",
