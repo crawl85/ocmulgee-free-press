@@ -1,27 +1,29 @@
 import Link from "next/link";
-import Image from "next/image";
+import StoryVisual from "@/components/StoryVisual";
 import { getAuthorProfile, type Article } from "@/lib/content";
 
-export default function ArticleCard({ article, large = false }: { article: Article; large?: boolean }) {
+export default function ArticleCard({
+  article,
+  large = false,
+  index,
+}: {
+  article: Article;
+  large?: boolean;
+  index?: number;
+}) {
   const authorProfile = getAuthorProfile(article.author);
 
   return (
     <article className={`story-card accent-${article.accent} ${large ? "story-card-large" : ""}`}>
       <div
-        className={`story-art ${article.featuredImage ? "story-art-image" : ""}`}
+        className={`story-art ${article.featuredImage ? "story-art-image" : "story-art-editorial"}`}
         aria-hidden={article.featuredImage ? undefined : true}
       >
-        {article.featuredImage ? (
-          <Image
-            src={article.featuredImage}
-            alt={article.featuredImageAlt || ""}
-            fill
-            sizes={large ? "(max-width: 620px) 100vw, 50vw" : "(max-width: 620px) 100vw, 33vw"}
-            unoptimized
-          />
-        ) : null}
-        <span>{article.section}</span>
-        {!article.featuredImage ? <i /> : null}
+        <StoryVisual
+          article={article}
+          variantIndex={index}
+          sizes={large ? "(max-width: 620px) 100vw, 50vw" : "(max-width: 620px) 100vw, 33vw"}
+        />
       </div>
       <div className="story-copy">
         <p className="kicker">{article.eyebrow}</p>

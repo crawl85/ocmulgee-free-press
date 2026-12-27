@@ -33,15 +33,14 @@ export default function FlockWatchPage() {
           <Link href="/records">Open the source records →</Link>
         </div>
 
-        {flock.map((article) => (
-          <ArticleCard key={article.slug} article={article} large />
+        {flock.map((article, index) => (
+          <ArticleCard key={article.slug} article={article} large index={index} />
         ))}
       </section>
 
       <section
-        className="shell"
+        className="shell flock-map-section"
         aria-labelledby="deflock-map-heading"
-        style={{ paddingTop: "2rem", paddingBottom: "4rem" }}
       >
         <p>INTERACTIVE CAMERA MAP</p>
         <h2 id="deflock-map-heading">Explore the DeFlock Map</h2>
@@ -61,7 +60,7 @@ export default function FlockWatchPage() {
             display: "block",
             width: "100%",
             height: "650px",
-            border: "1px solid #b8b8b8",
+            border: "1px solid var(--ink)",
           }}
         />
 

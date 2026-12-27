@@ -18,7 +18,7 @@ export default function LocalPage() {
       <section className="shell listing-section">
         <div className="listing-grid">
           {local.map((article, index) => (
-            <ArticleCard key={article.slug} article={article} large={index === 0} />
+            <ArticleCard key={article.slug} article={article} large={index === 0} index={index} />
           ))}
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function LocalPage() {
         </div>
         <div className="listing-grid">
           {flockWatch.slice(0, 4).map((article, index) => (
-            <ArticleCard key={article.slug} article={article} large={index === 0} />
+            <ArticleCard key={article.slug} article={article} large={index === 0} index={index} />
           ))}
         </div>
       </section>

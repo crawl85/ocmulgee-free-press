@@ -3,6 +3,9 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import { notFound } from "next/navigation";
+import ArticleCard from "@/components/ArticleCard";
+import ReadingProgress from "@/components/ReadingProgress";
+import ShareButtons from "@/components/ShareButtons";
 import { articles, getArticle, getAuthorProfile, site, type ArticleImage } from "@/lib/content";
 import { absoluteUrl, articleDateIso } from "@/lib/seo";
 
@@ -31,6 +34,15 @@ function renderInlineLinks(text: string) {
         </a>
       );
     });
+}
+
+function cleanEyebrow(section: string, eyebrow: string) {
+  const normalized = eyebrow.replace(/\s*\|\s*/g, " · ");
+  const prefix = `${section.toUpperCase()} · `;
+  if (normalized.toUpperCase().startsWith(prefix)) {
+    return normalized.slice(prefix.length);
+  }
+  return normalized;
 }
 
 function renderArticleImage(image: ArticleImage, key: string) {
@@ -141,6 +153,15 @@ export default async function ArticlePage({
   const featuredImage = article.featuredImage
     ? absoluteUrl(article.featuredImage)
     : undefined;
+  const relatedArticles = [
+    ...articles.filter(
+      (item) => item.section === article.section && item.slug !== article.slug
+    ),
+    ...articles.filter(
+      (item) => item.section !== article.section && item.slug !== article.slug
+    ),
+  ].slice(0, 3);
+  const eyebrow = cleanEyebrow(article.section, article.eyebrow);
   const newsArticle = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
@@ -166,7 +187,7 @@ export default async function ArticlePage({
       url: absoluteUrl("/"),
       logo: {
         "@type": "ImageObject",
-        url: absoluteUrl("/images/ocmulgee-free-press-logo.png"),
+        url: absoluteUrl("/images/ocmulgee-free-press-logo-1200.webp"),
         width: 1200,
         height: 400,
       },
@@ -181,11 +202,14 @@ export default async function ArticlePage({
           __html: JSON.stringify(newsArticle).replace(/</g, "\\u003c"),
         }}
       />
+      <ReadingProgress />
       <article className="article-page">
         <header className="article-header shell">
-          <Link href={sectionLink} className="kicker">
-            {article.section} / {article.eyebrow}
-          </Link>
+          <nav className="article-breadcrumb" aria-label="Breadcrumb">
+            <Link href={sectionLink}>{article.section}</Link>
+            <span aria-hidden="true">›</span>
+            <span>{eyebrow}</span>
+          </nav>
 
           <h1>{article.title}</h1>
 
@@ -200,6 +224,8 @@ export default async function ArticlePage({
             <span>{article.date}</span>
             <span>{article.readTime}</span>
           </div>
+
+          <ShareButtons url={articleUrl} title={article.title} />
         </header>
 
         {article.featuredImage ? (
@@ -233,16 +259,6 @@ export default async function ArticlePage({
         )}
 
         <div className="shell article-body">
-          <aside>
-            <span>Share</span>
-
-            <a
-              href={`mailto:?subject=${encodeURIComponent(article.title)}`}
-            >
-              Email
-            </a>
-          </aside>
-
           <div>
             {(article.images || [])
               .filter(
@@ -309,6 +325,25 @@ export default async function ArticlePage({
           </div>
         </div>
       </article>
+
+      {relatedArticles.length > 0 ? (
+        <section
+          className="shell related-stories"
+          aria-labelledby="related-stories-title"
+        >
+          <div className="section-heading">
+            <div>
+              <p>Keep reading</p>
+              <h2 id="related-stories-title">More reporting</h2>
+            </div>
+          </div>
+          <div className="listing-grid related-grid">
+            {relatedArticles.map((related, index) => (
+              <ArticleCard key={related.slug} article={related} index={index + 1} />
+            ))}
+          </div>
+        </section>
+      ) : null}
     </main>
   );
 }

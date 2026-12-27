@@ -110,7 +110,7 @@ export default async function AuthorPage({ params }: AuthorPageProps) {
             </div>
             <div className="listing-grid">
               {authorArticles.map((article, index) => (
-                <ArticleCard key={article.slug} article={article} large={index === 0} />
+                <ArticleCard key={article.slug} article={article} large={index === 0} index={index} />
               ))}
             </div>
           </section>

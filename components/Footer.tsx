@@ -3,6 +3,8 @@ import PreferredSourceButton from "@/components/PreferredSourceButton";
 import { site } from "@/lib/content";
 
 export default function Footer() {
+  const subscribeHref = `mailto:${site.email}?subject=${encodeURIComponent("Subscribe to newsroom updates")}&body=${encodeURIComponent("Please add me to The Ocmulgee Free Press email updates.\n\nName:\nCity:")}`;
+
   return (
     <footer className="site-footer">
       <PreferredSourceButton />
@@ -14,9 +16,10 @@ export default function Footer() {
         <div>
           <h2>Sections</h2>
           <Link href="/local">Local</Link>
+          <Link href="/accountability">Accountability</Link>
+          <Link href="/flock-watch">FLOCK Watch</Link>
           <Link href="/records">Open Records</Link>
           <Link href="/civic-calendar">Civic Calendar</Link>
-          <Link href="/flock-watch">FLOCK Watch</Link>
           <Link href="/citizen-resources">Citizen Resources</Link>
           <Link href="/know-your-rights">Know Your Rights</Link>
         </div>
@@ -27,8 +30,12 @@ export default function Footer() {
           <Link href="/corrections">Corrections</Link>
           <Link href="/authors/ocmulgee-free-press">Authors</Link>
           <Link href="/contact">Contact &amp; tips</Link>
+        </div>
+        <div>
+          <h2>Get updates</h2>
+          <a href={subscribeHref}>Get stories by email</a>
+          <Link href="/contact">Send a confidential tip</Link>
           <a href={`mailto:${site.email}`}>{site.email}</a>
-          <Link href="/admin">Content Studio</Link>
         </div>
       </div>
       <div className="shell footer-bottom">
