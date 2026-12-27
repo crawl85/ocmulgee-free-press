@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "slug": "who-can-afford-to-keep-asking-macon-bibb-for-public-records",
+      "section": "Local",
+      "eyebrow": "EDITORIAL | OPEN RECORDS",
+      "title": "Who can afford to keep asking Macon-Bibb for public records?",
+      "dek": "Ignored emails, disputed fees and delays put the cost of obtaining public records on Macon-Bibb residents.",
+      "author": "Casey Fairview",
+      "date": "December 27, 2026",
+      "readTime": "2 min read",
+      "featured": false,
+      "accent": "red",
+      "body": [
+        "An ignored email costs a county agency almost nothing. It costs the resident who sent it another afternoon of checking an inbox, writing a follow-up and trying to find somebody willing to answer. Macon-Bibb agencies have put too much of that work on the people Georgia’s Open Records Act is supposed to serve.",
+        "In covering county government, the Ocmulgee Free Press has encountered unreasonable delays, emails that went unanswered and fees we believe exceeded what Georgia law allows. The questions left hanging are often simple. When can the public inspect the records? What work does this fee cover? If an agency is withholding something, what law gives it that authority?",
+        "Georgia law gives those questions real consequences. Agencies generally have three business days to produce available records. If responsive records exist and need more time, the agency must describe them, give a timeline and provide access as soon as practicable. When an agency withholds material under an exemption, it must identify the specific legal authority it relies on. A resident should be able to read the response and understand what happens next.",
+        "Fees deserve the same scrutiny. The Act limits what agencies can charge for searching, retrieving and redacting records. It generally ties the labor rate to the lowest-paid full-time employee qualified to do the work and makes the first quarter hour free. An agency that assesses a fee ought to be able to show its arithmetic. When a resident challenges an unlawful charge, the burden of explaining the bill belongs with the office that issued it. Silence leaves the resident to choose between paying a disputed fee and giving up on seeing a public record.",
+        "Delay carries a cost even when the records eventually arrive. A resident who gets a document before a public meeting can use it to question a proposal while officials still have a choice. The same document delivered after the vote tells that resident what they might have said when it mattered. An agency can count the request as fulfilled. The resident cannot get that opportunity back.",
+        "County leaders can start by asking each office to publish how many requests are overdue under its own promised timelines, how long the oldest has been waiting and who is responsible for getting it answered. Give residents an itemized basis for fees. When a promised date slips, contact the person waiting and explain why. Those are ordinary expectations for any office that sends bills and sets deadlines for the public.",
+        "Macon-Bibb residents already pay for the government that creates these records. They should be able to see what it does without having to make a second job out of asking.",
+        "[Georgia Open Records Act, O.C.G.A. § 50-18-71](https://law.justia.com/codes/georgia/title-50/chapter-18/article-4/section-50-18-71/)"
+      ],
+      "images": []
+    },
+    {
       "slug": "macon-bibb-education-blight-tax-refunds",
       "section": "Local",
       "eyebrow": "LOCAL | TAXATION & PUBLIC RECORDS",
